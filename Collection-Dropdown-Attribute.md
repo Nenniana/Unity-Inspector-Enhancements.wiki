@@ -24,7 +24,6 @@ private FieldType fieldName;
 ```
 
 ## Additional Constructor Syntax
-// Using a method with parameters
 ```csharp
 // Using a method with parameters
 [CollectionDropdown("memberName", param1, param2, param3)]
