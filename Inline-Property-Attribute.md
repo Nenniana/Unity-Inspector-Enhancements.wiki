@@ -25,6 +25,21 @@ The `[InlineProperty]` attribute supports the following capabilities:
 private MyCustomStruct inlineStruct;
 ```
 
+## Additional Constructor Syntax
+```csharp
+// Specifying display mode (None, PrependName, or HeaderName)
+[InlineProperty(InlinePropertyNameMode.PrependName)]
+
+// Specifying a custom header name
+[InlineProperty("Custom Header")]
+
+// Specifying both display mode and custom header
+[InlineProperty(InlinePropertyNameMode.PrependName, "Custom Header")]
+
+// Specifying custom header and display mode, with arguments reversed
+[InlineProperty("Custom Header", InlinePropertyNameMode.PrependName)]
+```
+
 ## Example 1: Decorating the Class with Custom Naming Mode, Overwritten at Field Level
 
 In this example, `[InlineProperty]` is applied both at the `TestStruct` struct level with a custom header and at specific fields. The field-level decorations overwrite the default behavior defined at the struct level.
