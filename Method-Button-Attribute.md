@@ -24,6 +24,15 @@ public void MethodName()
 }
 ```
 
+## Additional Constructor Syntax
+```csharp
+// Set parameter expansion state
+[MethodButton(false)]
+
+// Method with specific parameters
+[MethodButton(false, param1, param2, ...)]
+```
+
 ## Example 1: Using a Parameterless Method
 
 In this example, `LogMessage` is a parameterless method that will display a message in the Console when invoked from the Inspector.
