@@ -1,7 +1,7 @@
 Welcome to the Unity-Inspector-Enhancements wiki!
 
 ## Table of contents
-- Installation
+- Getting Started
 - Attributes
   - Collection Dropdown `[CollectionDropdown]`
   - Hide-/ShowIf `[HideIf]` / `[ShowIf]`
