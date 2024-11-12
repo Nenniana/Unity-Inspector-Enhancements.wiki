@@ -23,6 +23,14 @@ Applying `[CollectionDropdown]` is straightforward. You specify the name of a co
 private FieldType fieldName;
 ```
 
+## Additional Constructor Syntax
+// Using a method with parameters
+```csharp
+// Using a method with parameters
+[CollectionDropdown("memberName", param1, param2, param3)]
+```
+
+
 ## Example 1: Using with a Field Reference
 
 In this example, `selectedColor` is a `string` field that allows you to select from a predefined array of color names.
