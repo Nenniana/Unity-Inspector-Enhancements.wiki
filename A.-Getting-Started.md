@@ -1,5 +1,5 @@
 # Installation
-1. Download the package from the [GitHub repository](https://github.com/Nenniana/Unity-Inspector-Enhancements/Packages/InspectorEnhancements) packages folder.
+1. Download the package from the [GitHub repository](https://github.com/Nenniana/Unity-Inspector-Enhancements/tree/b1471982fc0892fe6c3d76a6cfc8e75952a9f5ea/Packages) packages folder.
 > _**Note:** This will be updated to use a Unity Asset Store link in the future._
 2. Open Unity, and import the package (`Assets` > `Import Package` > `Custom Package`).
 3. Select the downloaded package file to add it to your project.
