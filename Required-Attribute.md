@@ -46,5 +46,5 @@ You can also use `[Required]` with specific component references, such as `Rigid
 private Rigidbody playerRigidbody;
 ```
 
-**Result**: If `playerRigidbody` is left unassigned in the Inspector, a warning will alert you to assign a `Rigidbody` reference, preventing potential runtime errors.
+**Result**: If `playerRigidbody` is left unassigned in the Inspector, a warning will alert you, saying "Custom Error Message", until a `Rigidbody` reference has been assigned, preventing potential runtime errors.
 > _**Note:** Example image to be added here soon._
