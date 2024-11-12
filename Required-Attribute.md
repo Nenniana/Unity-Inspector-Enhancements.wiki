@@ -16,6 +16,12 @@ Using `[Required]` is straightforward. Simply apply the attribute above the fiel
 private GameObject importantObject;
 ```
 
+## Additional Constructor Syntax
+```csharp
+// Custom error message
+[Required("Custom error message")]
+```
+
 ## Example 1: Ensuring a GameObject Reference
 
 In this example, `importantObject` is a `GameObject` that must be assigned for the script to function correctly.
@@ -32,10 +38,10 @@ private GameObject importantObject;
 
 ## Example 2: Enforcing a Required Component Reference
 
-You can also use `[Required]` with specific component references, such as `Rigidbody`, to ensure they are assigned before runtime.
+You can also use `[Required]` with specific component references, such as `Rigidbody`, to ensure they are assigned before runtime, and specify a custom error message to be displayed if not set.
 
 ```csharp
-[Required]
+[Required("Custom Error Message")]
 [SerializeField]
 private Rigidbody playerRigidbody;
 ```
