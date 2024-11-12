@@ -12,13 +12,15 @@ The `[CollectionDropdown]` attribute supports the following capabilities:
 - **Dynamic Parameter Passing**: For methods with parameters, `[CollectionDropdown]` allows you to specify values for each parameter, providing flexibility in generating collections based on input values.
 
 # Syntax and Examples
+> **Note**: These examples use Unity’s `[SerializeField]` on `private` fields to promote encapsulation. This approach can help protect internal data from unintended access by other scripts and maintain clean, organized code. For more details, see Unity’s documentation on [SerializeField](https://docs.unity3d.com/ScriptReference/SerializeField.html).
 
 Applying `[CollectionDropdown]` is straightforward. You specify the name of a collection field or method as a string in the attribute. Here’s a breakdown of the different ways to use it.
 
 ## Basic Syntax
 ```csharp
 [CollectionDropdown("collectionOrMethodName")]
-public FieldType fieldName;
+[SerializeField]
+private FieldType fieldName;
 ```
 
 ## Example 1: Using with a Field Reference
@@ -27,7 +29,8 @@ In this example, `selectedColor` is a `string` field that allows you to select f
 
 ```csharp
 [CollectionDropdown("colors")]
-public string selectedColor;
+[SerializeField]
+private string selectedColor;
 
 private string[] colors = { "Red", "Blue", "Green", "Yellow", "Purple", "Orange" };
 ```
@@ -41,7 +44,8 @@ Here, `spawnPoint` is a `GameObject` field that allows selection from dynamicall
 
 ```csharp
 [CollectionDropdown("GetSpawnPoints")]
-public GameObject spawnPoint;
+[SerializeField]
+private GameObject spawnPoint;
 
 private List<GameObject> GetSpawnPoints()
 {
@@ -59,7 +63,8 @@ In cases where you want to generate options based on specific parameters, `[Coll
 
 ```csharp
 [CollectionDropdown("GetLevelRange", 1, 10)]
-public int selectedLevel;
+[SerializeField]
+private int selectedLevel;
 
 private int[] GetLevelRange(int start, int end)
 {
