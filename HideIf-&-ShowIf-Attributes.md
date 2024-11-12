@@ -17,13 +17,13 @@ The `[HideIf]` and `[ShowIf]` attributes support the following capabilities:
 Applying `[HideIf]` or `[ShowIf]` is straightforward. Specify the name of a `bool` field or a method that returns `bool` in the attribute.
 
 ## Basic Syntax
-```csharp
-[HideIf("conditionName")]
+```cs
 [SerializeField]
+[HideIf("conditionName")]
 private FieldType fieldName;
 
-[ShowIf("conditionName")]
 [SerializeField]
+[ShowIf("conditionName")]
 private FieldType fieldName;
 ```
 
@@ -41,8 +41,8 @@ In this example, `hiddenField` will be hidden in the Inspector when the `shouldH
 [SerializeField]
 private bool shouldHide;
 
-[HideIf("shouldHide")]
 [SerializeField]
+[HideIf("shouldHide")]
 private int hiddenField = 20;
 ```
 
@@ -54,8 +54,8 @@ private int hiddenField = 20;
 Here, `showFieldMethod` is shown based on the result of a method, `ReturnShouldShow`, which returns a boolean value. 
 
 ```csharp
-[ShowIf("ReturnShouldShow")]
 [SerializeField]
+[ShowIf("ReturnShouldShow")]
 private string showFieldMethod = "Visible when condition is met";
 
 private bool ReturnShouldShow()
@@ -75,8 +75,8 @@ In this example, `conditionalField` is hidden based on the result of a method, `
 [SerializeField]
 private bool shouldHide;
 
-[HideIf("CheckCondition", "shouldHide")]
 [SerializeField]
+[HideIf("CheckCondition", "shouldHide")]
 private int conditionalField = 30;
 
 private bool CheckCondition(bool parameter)
@@ -98,8 +98,8 @@ private bool shouldHide;
 [SerializeField]
 private bool shouldShow;
 
-[HideIf("shouldHide"), ShowIf("shouldShow")]
 [SerializeField]
+[HideIf("shouldHide"), ShowIf("shouldShow")]
 private string combinedField = "Conditionally Visible";
 ```
 
