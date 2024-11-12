@@ -1,7 +1,7 @@
 Welcome to the Unity-Inspector-Enhancements wiki!
 
 ## Table of contents
-- [Getting Started](./Getting-Started)
+- [Getting Started](./A.-Getting-Started)
 - Attributes
   - [Collection Dropdown Attribute](./Collection-Dropdown-Attribute)
   - [HideIf / ShowIf Attributes](./HideIf-&-ShowIf-Attributes)
