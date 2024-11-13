@@ -55,12 +55,14 @@ Here, `showFieldMethod` is shown based on the result of a method, `ReturnShouldS
 
 ```csharp
 [SerializeField]
+private int number = 10;
+
+[SerializeField]
 [ShowIf("ReturnShouldShow")]
 private string showFieldMethod = "Visible when condition is met";
 
-private bool ReturnShouldShow()
-{
-    return true; // Replace with custom logic
+private bool ReturnShouldShow() {
+    return number >= 5;
 }
 ```
 
