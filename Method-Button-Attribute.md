@@ -49,7 +49,8 @@ public void LogMessage()
 ```
 
 **Result**: In the Inspector, a button labeled “Log Message” will appear, allowing you to trigger `LogMessage` by clicking the button.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/MethodButton/Example1.gif)
 
 ## Example 2: Using a Method with Parameters (Inspector-Generated Inputs)
 
@@ -64,7 +65,8 @@ public void SetPlayerStats(int level, string playerName)
 ```
 
 **Result**: A button labeled “Set Player Stats” will appear in the Inspector, accompanied by input fields for the `level` and `playerName` parameters. You can enter values directly into these fields before pressing the button to invoke the method.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/MethodButton/Example2.gif)
 
 ## Example 3: Using a Method with Parameters and Default Values
 
@@ -82,7 +84,8 @@ public void PrintMessageMultipleTimes(string message, int repeatCount)
 ```
 
 **Result**: A button labeled “Print Message Multiple Times” will appear in the Inspector, and when clicked, it will print "Hello World" three times to the Console by default.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 3 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/MethodButton/Example3.gif)
 
 ## Example 4: Using a Method with Field References as Parameters
 
@@ -101,4 +104,5 @@ public void ApplyDamage(int amount)
 ```
 
 **Result**: A button labeled “Apply Damage” will appear in the Inspector. When clicked, it will execute `ApplyDamage` using the current value of `damageAmount`.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 4 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/MethodButton/Example4.gif)
