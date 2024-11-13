@@ -47,7 +47,8 @@ private int hiddenField = 20;
 ```
 
 **Result**: When `shouldHide` is `true`, `hiddenField` will be hidden in the Inspector. When `shouldHide` is `false`, `hiddenField` will be visible.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideShowIf/Example1.gif)
 
 ## Example 2: Showing a Field Based on a Method Condition
 
@@ -67,7 +68,8 @@ private bool ReturnShouldShow() {
 ```
 
 **Result**: `showFieldMethod` will be shown when `ReturnShouldShow` returns `true` and hidden when it returns `false`.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideShowIf/Example2.gif)
 
 ## Example 3: Using Method Parameters for Conditional Visibility
 
@@ -88,7 +90,8 @@ private bool CheckCondition(bool parameter)
 ```
 
 **Result**: `conditionalField` will be hidden if `CheckCondition` returns `true` based on the value of `shouldHide`. When `shouldHide` is `false`, `conditionalField` will be visible.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 3 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideShowIf/Example3.gif)
 
 ## Example 4: Combining HideIf and ShowIf for Complex Conditions
 
@@ -106,4 +109,5 @@ private string combinedField = "Conditionally Visible";
 ```
 
 **Result**: `combinedField` will be visible only when `shouldShow` is `true` and `shouldHide` is `false`. If `shouldHide` is `true` or `shouldShow` is `false`, the field will be hidden.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 4 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideShowIf/Example4.gif)
