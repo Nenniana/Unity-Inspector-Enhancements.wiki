@@ -5,7 +5,12 @@
 3. Select the downloaded package file to add it to your project.
 
 # Basic Usage
-After importing, you can start applying attributes to your fields or methods in your scripts:
+After importing, add InspectorEnhancements to your script:
+```csharp
+using InspectorEnhancements;
+```
+
+And you can start applying attributes to your fields or methods:
 ```csharp
 [MethodButton]
 public void MyMethod() { /* ... */ }
