@@ -61,7 +61,8 @@ private TestStruct structWithPrepend;
 ```
 
 **Result**: The Inspector displays `structWithPrepend` inline, with each field name prefixed with "structWithPrepend_". The header "Custom Struct Header" from the struct-level attribute is not applied here because the field-level `[InlineProperty]` attribute overrides it.
-> _**Note:** Example image to be added here soon._
+
+![Image of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/InlineProperty/Example1.png)
 
 ## Example 2: Applying Inline Property at Both the Class and Field Level with Default Behavior
 
@@ -81,7 +82,8 @@ private TestClass defaultClass;
 ```
 
 **Result**: The `defaultClass` fields appear directly in the Inspector without any additional labels or headers, providing a clean and organized view.
-> _**Note:** Example image to be added here soon._
+
+![Image of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/InlineProperty/Example2.png)
 
 ## Example 3: Using Class-Level Header with Field-Level Reference
 
@@ -103,4 +105,5 @@ private TestStruct structWithHeader;
 ```
 
 **Result**: The Inspector displays `structWithHeader` inline, using the "Custom Struct Header" specified at the struct level. Each field within `TestStruct` (`intField`, `floatField`, and `vectorField`) is displayed directly in the Inspector under this header without additional prefixes or labels, since no parameters were specified at the field level to override the struct’s configuration.
-> _**Note:** Example image to be added here soon._
+
+![Image of Example 3 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/InlineProperty/Example3.png)
