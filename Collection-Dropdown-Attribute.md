@@ -47,17 +47,17 @@ private string[] colors = { "Red", "Blue", "Green", "Yellow", "Purple", "Orange"
 
 ## Example 2: Using with a Parameterless Method
 
-Here, `spawnPoint` is a `GameObject` field that allows selection from dynamically generated spawn points by calling a parameterless method `GetSpawnPoints`.
+Here, `spawnPoint` is a `Vector3` field that allows selection from dynamically generated spawn points by calling a parameterless method `GetSpawnPoints`.
 
 ```csharp
 [CollectionDropdown("GetSpawnPoints")]
 [SerializeField]
-private GameObject spawnPoint;
+private Vector3 spawnPoint;
 
-private List<GameObject> GetSpawnPoints()
+private List<Vector3> GetSpawnPoints() 
 {
     // Generate or retrieve a list of spawn points
-    return new List<GameObject> { spawnPoint1, spawnPoint2, spawnPoint3 };
+    return new List<Vector3> { new Vector3(0, 4, 2), new Vector3(5, 2, 27), new Vector3(8, 2, 5) };
 }
 ```
 
