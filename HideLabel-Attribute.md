@@ -23,7 +23,8 @@ private float transparency;
 ```
 
 **Result**: In the Inspector, this field will display only the float input box without a label, making it more visually streamlined.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideLabel/Example1.png)
 
 ## Example 2: Using with Unity Native Types
 You can also apply `[HideLabel]` to native Unity types like `Color` to hide the label, useful when the color picker speaks for itself.
@@ -35,4 +36,5 @@ private Color mainColor;
 ```
 
 **Result**: The `Color` field will show only the color picker without the label, creating a minimalistic and user-friendly look.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/HideLabel/Example2.png)
