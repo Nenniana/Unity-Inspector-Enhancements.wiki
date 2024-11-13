@@ -43,7 +43,7 @@ private string[] colors = { "Red", "Blue", "Green", "Yellow", "Purple", "Orange"
 ```
 
 **Result**: In the Inspector, `selectedColor` will display a dropdown with the values from `colors`, allowing easy selection from the predefined list.
-![Gif of result](../WikiAssets/CollectionDropdown/Example1.gif)
+![Gif of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/CollectionDropdown/Example1.gif)
 
 
 ## Example 2: Using with a Parameterless Method
@@ -63,7 +63,7 @@ private List<Vector3> GetSpawnPoints()
 ```
 
 **Result**: The dropdown for `spawnPoint` in the Inspector will display the items returned by `GetSpawnPoints`.
-> _**Note:** Example image to be added here soon._
+![Gif of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/CollectionDropdown/Example2.gif)
 
 ## Example 3: Using with a Method with Parameters
 
@@ -82,4 +82,4 @@ private int[] GetLevelRange(int start, int end)
 ```
 
 **Result**: In the Inspector, `selectedLevel` will show a dropdown with integers from 1 to 10, as specified in the `[CollectionDropdown]` attribute.
-> _**Note:** Example image to be added here soon._
+![Gif of Example 3 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/CollectionDropdown/Example3.gif)
