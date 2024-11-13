@@ -43,7 +43,7 @@ private string[] colors = { "Red", "Blue", "Green", "Yellow", "Purple", "Orange"
 ```
 
 **Result**: In the Inspector, `selectedColor` will display a dropdown with the values from `colors`, allowing easy selection from the predefined list.
-![Gif of result](https://github.com/Nenniana/Unity-Inspector-Enhancements/WikiAssets/CollectionDropdown/Example1.gif)
+![Gif of result](../WikiAssets/CollectionDropdown/Example1.gif)
 
 
 ## Example 2: Using with a Parameterless Method
