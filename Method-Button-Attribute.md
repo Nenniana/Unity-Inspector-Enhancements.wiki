@@ -30,6 +30,9 @@ public void MethodName()
 [MethodButton(false)]
 
 // Method with specific parameters
+[MethodButton(param1, param2, ...)]
+
+// Method with parameter expansion state and specific parameters
 [MethodButton(false, param1, param2, ...)]
 ```
 
