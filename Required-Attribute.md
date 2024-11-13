@@ -34,7 +34,7 @@ private GameObject importantObject;
 
 **Result**: In the Inspector, a warning will appear if `importantObject` is left unassigned, prompting you to assign a value.
 
-> _**Note:** Example image to be added here soon._
+![Gif of Example 1 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/Required/Example1.png)
 
 ## Example 2: Enforcing a Required Component Reference
 
@@ -47,4 +47,5 @@ private Rigidbody playerRigidbody;
 ```
 
 **Result**: If `playerRigidbody` is left unassigned in the Inspector, a warning will alert you, saying "Custom Error Message", until a `Rigidbody` reference has been assigned, preventing potential runtime errors.
-> _**Note:** Example image to be added here soon._
+
+![Gif of Example 2 result](https://github.com/Nenniana/Unity-Inspector-Enhancements/blob/develop/WikiAssets/Required/Example2.png)
