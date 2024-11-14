@@ -1,4 +1,4 @@
-# Inline Property Attribute
+# Overview
 
 The `[InlineProperty]` attribute inlines the fields of a serializable class or struct, displaying them directly within the Inspector instead of requiring a nested view. This attribute allows for organized, inline data display, making it easier to manage complex data structures within the Inspector. The attribute can be applied at both the class/struct level and individual field level, with field-level decoration taking precedence. 
 
